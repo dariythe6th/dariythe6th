@@ -2,7 +2,7 @@
 
 **Backend и Full-Stack разработчик** с 6-летним опытом в создании современных веб-приложений, AI-решений и мобильных приложений.
 
-## 🛠️ Технологический стек
+## Технологический стек
 
 ### **Backend**
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=java&logoColor=white)
@@ -27,25 +27,25 @@
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 
-## 🚀 Ключевые проекты
+## Ключевые проекты
 
 ### **[Nexium](https://dariythe6th.github.io/Nexium/html/index.html)** - Командный портал
 Портал для управления проектами и разработки инновационных решений
 
-## 🎓 Образование
+## Образование
 
 - **РТУ МИРЭА** (2023–2027) - Бакалавриат, Программная инженерия
 - **Пекинский технологический институт** (2025–2026) - Программа обмена, Computer Science
 - **Samsung Academy** (2023–2024) - Мобильная разработка на Java
 - **Иннополис, РТУ МИРЭА** (2024–2025) - Технологии DevOps
 
-## 📈 Статистика GitHub
+## Статистика GitHub
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=dariythe6th&show_icons=true&theme=radical)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dariythe6th&layout=compact&theme=radical)
 
-## 📫 Контакты
+## Контакты
 
 [![Email](https://img.shields.io/badge/Email-dunya.rodionova@gmail.com-blue?style=flat-square&logo=gmail)](mailto:dunya.rodionova@gmail.com)
 [![Telegram](https://img.shields.io/badge/Telegram-@rodionova_daria_n-blue?style=flat-square&logo=telegram)](https://t.me/rodionova_daria_n)
